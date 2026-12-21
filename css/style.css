@@ -1,0 +1,95 @@
+/* ---------- Couleurs de la boutique ---------- */
+:root {
+    --rose: #db5882;
+    --rose-fonce: #b03460;
+    --or: #d4af37;
+}
+
+/* ---------- Nom dans la navbar ---------- */
+.brand-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--or) !important;
+}
+
+/* ---------- Bannière de la boutique ---------- */
+.shop-hero {
+    background: linear-gradient(135deg, var(--rose), var(--rose-fonce));
+    color: white;
+}
+
+.shop-hero__title {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: white;
+    text-shadow: 3px 3px 0 var(--or);
+}
+
+.shop-hero__tagline {
+    font-size: 1.4rem;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+/* ---------- Titres et boutons ---------- */
+.title {
+    font-family: 'Playfair Display', serif;
+}
+
+.card-footer-item {
+    color: var(--rose-fonce);
+    font-weight: 600;
+}
+
+.card-footer-item:hover {
+    background-color: var(--rose);
+    color: white;
+}
+
+/* ---------- Footer ---------- */
+.footer .content p {
+    font-family: 'Playfair Display', serif;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+    .shop-hero__title {
+        font-size: 3rem;
+        letter-spacing: 4px;
+    }
+}
+
+/* ---------- Nom du projet dans le portfolio ---------- */
+.card .brand-name {
+    color: var(--rose-fonce) !important;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+/* ---------- Barre de navigation rose ---------- */
+.navbar.is-dark {
+    background: linear-gradient(90deg, #db5882, #b03460);
+}
+
+/* ---------- Nom Lamsa mis en valeur ---------- */
+.brand-name {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 2.2rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 4px;
+    color: #ffd86b !important;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+.brand-name:hover {
+    background: transparent !important;
+    color: #ffffff !important;
+}
+
+/* ---------- Titres en police élégante ---------- */
+h1, h2, h3, .title {
+    font-family: 'Playfair Display', Georgia, serif !important;
+}
